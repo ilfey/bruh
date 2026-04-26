@@ -1,0 +1,1 @@
+from .jikan_api_exception import JikanApiException
